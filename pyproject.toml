@@ -1,0 +1,22 @@
+[project]
+name = "ray-actor-oom"
+version = "0.1.0"
+description = "Ray Tune experiments for a CIFAR-10 network and a heart-disease network"
+requires-python = ">=3.9"
+dependencies = [
+    "filelock",
+    "numpy",
+    "pandas",
+    "pydantic",
+    "ray[tune]",
+    "scikit-learn",
+    "torch",
+    "torchvision",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
